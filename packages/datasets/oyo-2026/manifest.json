@@ -1,0 +1,64 @@
+{
+  "manifestVersion": 1,
+  "datasetId": "oyo-2026",
+  "datasetVersion": "sha256:473f866d1e7b993b6151d7c4620519769d68b10fa57c01c3af61aae2640e313e",
+  "title": "Oyo State FY 2026 NCOA Approved Budget",
+  "jurisdiction": "Oyo State, Nigeria",
+  "fiscalYear": 2026,
+  "status": "indexed",
+  "source": {
+    "title": "OYO STATE FY 2026 NCOA APPROVED BUDGET",
+    "publisher": "Oyo State Ministry of Budget and Economic Planning",
+    "sourceUrl": "https://budget.oyostate.gov.ng/download/oyo-state-fy-2026-ncoa-approved-budget/",
+    "sourcePublishedAt": "2026-01-30",
+    "retrievedAt": null,
+    "retrievalDateNote": "The original download date was not recorded; it is intentionally left unknown.",
+    "filename": "OYO-STATE-FY-2026-NCOA-APPROVED-BUDGET.pdf",
+    "sha256": "473f866d1e7b993b6151d7c4620519769d68b10fa57c01c3af61aae2640e313e",
+    "sizeBytes": 8189235,
+    "pdfMetadataCreatedAt": "D:20260130105100Z",
+    "pageCount": 214
+  },
+  "generatedAt": "2026-11-28T11:37:06+00:00",
+  "indexerVersion": "0.1.0",
+  "lineCount": 1248,
+  "reviewEntryCount": 23,
+  "candidateAmountCount": 20,
+  "anomalyCount": null,
+  "reviewCountsByReason": {
+    "amount_not_aligned_to_description": 20,
+    "duplicate_project_code_on_page": 2,
+    "unsupported_page_layout": 1
+  },
+  "evidence": {
+    "lineCropCount": 1248,
+    "lineCropBytes": 8544018,
+    "candidateEvidencePageCount": 20
+  },
+  "artifacts": {
+    "lines": {
+      "path": "lines.json",
+      "sha256": "ccfc1ba990ba577513fcbec016b5f73c6994caae67a628466adee2bdc50b2dec",
+      "sizeBytes": 767743,
+      "recordCount": 1248
+    },
+    "review": {
+      "path": "review.json",
+      "sha256": "8a2473543ae3e1c780b3be5c10d0d5bf1c38f7a7c4852aef195180bcc67ad836",
+      "sizeBytes": 23018,
+      "recordCount": 23
+    },
+    "candidateEvidencePdf": {
+      "path": "review/candidate-evidence.pdf",
+      "sha256": "6a20ea8744f1f4cf855e7e1cbf93e97b3303b0ec3a77f8d3c787c80bda813800",
+      "sizeBytes": 851981,
+      "recordCount": 20
+    }
+  },
+  "limitations": [
+    "One health-sector summary page was recognized as an unsupported layout and excluded from line extraction.",
+    "Twenty amount candidates were withheld from accepted line records because their vertical alignment with the extracted description did not meet the configured threshold.",
+    "Two repeated project-code rows were retained with distinct line IDs and flagged for human review.",
+    "The dataset has not been human-verified; extracted records remain machine-extracted."
+  ]
+}

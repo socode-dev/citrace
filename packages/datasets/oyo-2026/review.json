@@ -1,0 +1,470 @@
+[
+  {
+    "reviewId": "review_379acdd500edc0dab2df2d9b",
+    "pageNumber": 1,
+    "projectCode": "13100124024700",
+    "projectCodeY0Pt": 301.49,
+    "description": "SERVANTS REHABILITATION/ REPAIR OF ICT INFRASTRUCTURE",
+    "economicClassification": "CONSTRUCTION OF ICT INFRASTRUCTURES",
+    "functionClassification": "EXECUTIVE AND LEGISLATIVE ORGANS",
+    "candidate2026AmountsNgn": [100000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 300.17,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_4ceb23355939d9bdb60d8a64",
+        "amountNgn": 100000000.0,
+        "bbox": [637.145751953125, 303.65185546875, 661.1332397460938, 308.1988525390625],
+        "distanceFromDescriptionBaselinePt": 3.48,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 1
+      }
+    ]
+  },
+  {
+    "reviewId": "review_2a151ab338fd988eed0ac2ae",
+    "pageNumber": 2,
+    "projectCode": "13100124022100",
+    "projectCodeY0Pt": 79.73,
+    "description": "870530900 ACQUISITION OF SOFTWARE FOR USE HELICOPTER",
+    "economicClassification": "PURCHASE OF SECURITY EQUIPMENT",
+    "functionClassification": "FIRE PROTECTION SERVICES",
+    "candidate2026AmountsNgn": [1973000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 78.47,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_e766979038470c12aae0aa2e",
+        "amountNgn": 1973000000.0,
+        "bbox": [634.236572265625, 81.891845703125, 661.0702514648438, 86.43885040283203],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 2
+      }
+    ]
+  },
+  {
+    "reviewId": "review_b6749945615f601dd57bbed2",
+    "pageNumber": 6,
+    "projectCode": "13100124010100",
+    "projectCodeY0Pt": 259.49,
+    "description": "i5, 16GB Ram 256GB SSD, Seven (7) Desktop Core i5 8GB Ram 512 SSD, 19\" FlatScreen Monitor and Five (5) Shreadder Machine Purchase of (8) HP LASERJET M107A Printer, Two (2) HP LASERJET M107W Printer, One (1) HP Mono Laserjet M211DW Printer One (1)HP Mono",
+    "economicClassification": "PURCHASE OF COMPUTER PRINTERS",
+    "functionClassification": "GENERAL PERSONNEL SERVICES",
+    "candidate2026AmountsNgn": [2500000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 253.31,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_4895a02f4d40c959e9257575",
+        "amountNgn": 2500000.0,
+        "bbox": [640.9701538085938, 261.65185546875, 661.1305541992188, 266.1988525390625],
+        "distanceFromDescriptionBaselinePt": 8.34,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 3
+      }
+    ]
+  },
+  {
+    "reviewId": "review_2609302abb37ff783a4b8a78",
+    "pageNumber": 6,
+    "projectCode": "13100124010200",
+    "projectCodeY0Pt": 271.85,
+    "description": "LASERJET PRO M203DW @385,000 Five (5) Honda Elpaq Ful Corper 2.8Kva Generator",
+    "economicClassification": "PURCHASE OF POWER GENERATING",
+    "functionClassification": "GENERAL PERSONNEL SERVICES",
+    "candidate2026AmountsNgn": [5000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 270.59,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_fa45e45037c57ee0ed26a360",
+        "amountNgn": 5000000.0,
+        "bbox": [640.9701538085938, 274.0118408203125, 661.1305541992188, 278.558837890625],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 4
+      }
+    ]
+  },
+  {
+    "reviewId": "review_4da09862ee694ee1d66cb426",
+    "pageNumber": 7,
+    "projectCode": "13100124015400",
+    "projectCodeY0Pt": 202.73,
+    "description": "PURCHASE OF GIANT PHOTOCOPYING MACHINE",
+    "economicClassification": "PURCHASE OF PHOTOCOPYING",
+    "functionClassification": "FINANCIAL AND FISCAL AFFAIRS",
+    "candidate2026AmountsNgn": [5000000.0],
+    "reason": "duplicate_project_code_on_page"
+  },
+  {
+    "reviewId": "review_1f6b72398e8da2995327c77b",
+    "pageNumber": 9,
+    "projectCode": "01060125000100",
+    "projectCodeY0Pt": 310.97,
+    "description": "Framers. PLANTING OF TREE FOR BEAUTIFICATION ALONG CIRCULAR ROADS",
+    "economicClassification": "TREE PLANTING",
+    "functionClassification": "AGRICULTURE",
+    "candidate2026AmountsNgn": [150000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 309.71,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_ea5b02a9566968c5b58c8134",
+        "amountNgn": 150000000.0,
+        "bbox": [637.1109619140625, 313.1318359375, 661.109375, 317.6788330078125],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 5
+      }
+    ]
+  },
+  {
+    "reviewId": "review_2a8ca581fa6dad32179bc2a5",
+    "pageNumber": 10,
+    "projectCode": "13100124014600",
+    "projectCodeY0Pt": 389.69,
+    "description": "Raincoats and Boots PURCHASE OF PROJECTOR: One(1 no.) Optoma S336 400 Lumen Projector",
+    "economicClassification": "PURCHASE OF PROJECTORS",
+    "functionClassification": "FINANCIAL AND FISCAL AFFAIRS",
+    "candidate2026AmountsNgn": [1000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 388.43,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_525e0f27e991c47fa4c61250",
+        "amountNgn": 1000000.0,
+        "bbox": [640.9701538085938, 391.85186767578125, 661.1305541992188, 396.39886474609375],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 6
+      }
+    ]
+  },
+  {
+    "reviewId": "review_711c372991d5a19d10a92f0c",
+    "pageNumber": 12,
+    "projectCode": "13100124008500",
+    "projectCodeY0Pt": 261.89,
+    "description": "10 GENERATION 1 TERIBITE COREi7 FOR 10 OFFICERS ) CONSTRUCTION OF ICT INFRASTRUCTURES",
+    "economicClassification": "CONSTRUCTION OF ICT",
+    "functionClassification": "OVERALL PLANNING AND STATISTICAL",
+    "candidate2026AmountsNgn": [70000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 260.63,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_d44f7eb7df34948f532315ac",
+        "amountNgn": 70000000.0,
+        "bbox": [639.0693359375, 264.05181884765625, 661.1296997070312, 268.59881591796875],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 7
+      }
+    ]
+  },
+  {
+    "reviewId": "review_7c52f5de8a8d1ad66aa3c410",
+    "pageNumber": 17,
+    "projectCode": "02100124002400",
+    "projectCodeY0Pt": 271.61,
+    "description": "Purchase 6 Nos. oF HP Core i-5 Lap tops and 2 hP desktop computers for the Agency",
+    "economicClassification": "PURCHASE OF OTHER EQUIPMENTS",
+    "functionClassification": "CULTURAL SERVICES",
+    "candidate2026AmountsNgn": [1000000.0],
+    "reason": "duplicate_project_code_on_page"
+  },
+  {
+    "reviewId": "review_12bdc5735274da7285694eca",
+    "pageNumber": 18,
+    "projectCode": "06100124004400",
+    "projectCodeY0Pt": 222.53,
+    "description": "Road Capacity. PURCHASE OF 5UNITS OF OFFICE CHAIR AND TABLES",
+    "economicClassification": "PURCHASE OF OFFICE FURNITURE",
+    "functionClassification": "HOUSING DEVELOPMENT",
+    "candidate2026AmountsNgn": [33000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 220.01,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_c06ddb0b33aaeb77dd48e7a5",
+        "amountNgn": 33000000.0,
+        "bbox": [639.0490112304688, 224.6918487548828, 661.109375, 229.23886108398438],
+        "distanceFromDescriptionBaselinePt": 4.68,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 8
+      }
+    ]
+  },
+  {
+    "reviewId": "review_6e58868db6e9d89dbbb3d168",
+    "pageNumber": 18,
+    "projectCode": "06100124004600",
+    "projectCodeY0Pt": 247.13,
+    "description": "PURCHASE OF SURVEING EQUIPMENT(THEODOLITE,GPS DEVICE AND DRONES)",
+    "economicClassification": "PURCHASES OF SURVEYING EQUIPMENT",
+    "functionClassification": "HOUSING DEVELOPMENT",
+    "candidate2026AmountsNgn": [66000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 244.67,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_496d0b13726ed752c2216d71",
+        "amountNgn": 66000000.0,
+        "bbox": [639.0490112304688, 249.29183959960938, 661.109375, 253.83885192871094],
+        "distanceFromDescriptionBaselinePt": 4.62,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 9
+      }
+    ]
+  },
+  {
+    "reviewId": "review_4e6111f56731177c0bff93b8",
+    "pageNumber": 18,
+    "projectCode": "06100124005000",
+    "projectCodeY0Pt": 306.41,
+    "description": "Rehabilitation/ repair of boundaries Computer software acquisition; Establishment & maintenance of survey control",
+    "economicClassification": "PILLARS/ RIGHT OF WAYS 23030122 - REHABILITATION/REPAIRS OF BOUNDARIES",
+    "functionClassification": "HOUSING DEVELOPMENT",
+    "candidate2026AmountsNgn": [2000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 312.53,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_ec1c2780c042c1126a0d0daf",
+        "amountNgn": 2000000.0,
+        "bbox": [640.9498291015625, 308.57183837890625, 661.1102294921875, 313.11883544921875],
+        "distanceFromDescriptionBaselinePt": 3.96,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 10
+      }
+    ]
+  },
+  {
+    "reviewId": "review_129d26ca267c0cfd33e9dca8",
+    "pageNumber": 23,
+    "projectCode": "05050125003800",
+    "projectCodeY0Pt": 414.77,
+    "description": "@N20,000 CONSTRUCTION OF STREET LIGHT ACROSS THE HOSTEL",
+    "economicClassification": "CONSTRUCTION OF TRAFFIC /STREET LIGHTS",
+    "functionClassification": "SECOND STAGE OF TERTIARY EDUCATION",
+    "candidate2026AmountsNgn": [50000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 413.51,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_41f73c6707f6d86a86c47a41",
+        "amountNgn": 50000000.0,
+        "bbox": [639.0693359375, 416.9318542480469, 661.1296997070312, 421.4788513183594],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 11
+      }
+    ]
+  },
+  {
+    "reviewId": "review_284b4e0769c5cd2e1401c700",
+    "pageNumber": 25,
+    "projectCode": "05010224000200",
+    "projectCodeY0Pt": 187.97,
+    "description": "(2024Model). Purchase of KEKE NAPEP",
+    "economicClassification": "PURCHASE MOTOR CYCLES",
+    "functionClassification": "SECOND STAGE OF TERTIARY EDUCATION",
+    "candidate2026AmountsNgn": [0.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 186.71,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_be5c7e70cfd64e637dd2aac0",
+        "amountNgn": 0.0,
+        "bbox": [654.404541015625, 190.1318359375, 661.0865478515625, 194.67884826660156],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 12
+      }
+    ]
+  },
+  {
+    "reviewId": "review_74183e745fdf0f655564f638",
+    "pageNumber": 28,
+    "projectCode": "04010324000302",
+    "projectCodeY0Pt": 266.69,
+    "description": "PHARMACIST) DIGITILIZATION OF HUMAN RESOURCE FOR HEALTH",
+    "economicClassification": "PURCHASE OF HEALTH / MEDICAL EQUIPMENT",
+    "functionClassification": "HEALTH N.E.C.",
+    "candidate2026AmountsNgn": [2359999999.18],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 265.43,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_05d2a0c6085e1aa8f78ce9c0",
+        "amountNgn": 2359999999.18,
+        "bbox": [634.243896484375, 268.85186767578125, 661.0894165039062, 273.39886474609375],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 13
+      }
+    ]
+  },
+  {
+    "reviewId": "review_61e078fc1b93946925ec0704",
+    "pageNumber": 29,
+    "projectCode": "04010324002402",
+    "projectCodeY0Pt": 101.93,
+    "description": "INTERNAL AUDIT, (2) STORE, (1) REVENUE, (1) RECONCILIATION, (1) HIM, (2) CONFIDENTIAL REGISTRY , (2) OPEN REGISTRY, (1) PENSION & GRATUITY. (12) LAPTOP HP ( MID RANGE) ELITE BOOK 840G6 8GB INTEL CORE 15 SSD 256GB (22) @ 800,000.00 (17,600,000.00) FOR 11 DIRECTOR , 10 DEPUTY DIRECTOR AND 1 PR&S UNIT. LAPTOP BAG (22) @ 30,000.00 (660,000.00) . 7 PHOTOCOPIERS( MID - RANGE) @ 700,000.00 (4,900,000.00) CHAIRMAN, PS,",
+    "economicClassification": "PURCHASE OF COMPUTERS",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [150000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 109.31,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_03c191f2f20b3ffaf3c64626",
+        "amountNgn": 150000000.0,
+        "bbox": [637.1109619140625, 104.09184265136719, 661.109375, 108.63884735107422],
+        "distanceFromDescriptionBaselinePt": 5.22,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 14
+      }
+    ]
+  },
+  {
+    "reviewId": "review_55ad5140a2177ebb860bf1c5",
+    "pageNumber": 29,
+    "projectCode": "04010324002502",
+    "projectCodeY0Pt": 148.85,
+    "description": "ACCOUNT, ADMIN& SUPPLIES,PERSONNEL,MEDICAL SERVICES & PR&S. FLAS DRIVE 3.0 (30) @ 20,000 (600,000.00). HIGH SPEED OR NETWORK SCANNER (7) @ 2,000,000.00 (14,000,000.00) CHAIRMAN, PS, ACCOUNT, ADMIN& SUPPLIES,PERSONNEL,MEDICAL SERVICES & PR&S. PURCHASE OF (5) HIGH CAPACITY DIESEL 15 KVA 100 KVA GENERATOR FOR RRSH,AMTH,SAKI AND OYO @ 20,000,000.00 (100,000,000.00)",
+    "economicClassification": "PURCHASE OF POWER GENERATING SET",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [0.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 138.83,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_58ef133fe4f1d01189494603",
+        "amountNgn": 0.0,
+        "bbox": [654.404541015625, 151.0118408203125, 661.0865478515625, 155.55885314941406],
+        "distanceFromDescriptionBaselinePt": 12.18,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 15
+      }
+    ]
+  },
+  {
+    "reviewId": "review_b0ddd818a27e83f3c87dbe22",
+    "pageNumber": 29,
+    "projectCode": "04010324002602",
+    "projectCodeY0Pt": 183.41,
+    "description": "APATA,OKEHO,ERUWA AND GH ISEYIN. PURCHASE OF STATIONARY DIGITAL X - RAY MACHINE (2) @ 62,000,000.00. AMTH,RRSH. PURCHASE OF STANDARD DENTAL CHAIR (3)@ 4,000,000.00 (12,000,000.00) FLEXIBLE DENTURE MACHINE (3) @ 2,400,000 .00 (7,200,000.00)AUTOCLAVE MACHINE (4) @ 900,000.00 (3,600,000.00) DIGITAL X- RAY (2) @ 2,000,000.00",
+    "economicClassification": "PURCHASE OF HEALTH / MEDICAL EQUIPMENT",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [124000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 190.85,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_9767f5ba66351214e9381b8c",
+        "amountNgn": 124000000.0,
+        "bbox": [637.1109619140625, 185.57183837890625, 661.109375, 190.1188507080078],
+        "distanceFromDescriptionBaselinePt": 5.28,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 16
+      }
+    ]
+  },
+  {
+    "reviewId": "review_c506f1ddd793d66f440ac51a",
+    "pageNumber": 29,
+    "projectCode": "04010324002702",
+    "projectCodeY0Pt": 225.29,
+    "description": "(4,000,000.00) STUDENT MODEM (6) @ 150,000.00 (900,000.00) FORCEPT (30) @ 8,000.00 (240,000.00) FAST HANDPEACE (10) @ 60,000.00 (600,000.00) SLOW HANDPEACE (12)@ 25,000.00 (300,000.00)HAND INSTRUMENT(30)@ 15,000.00 (450,000.00) ULTRASONIC SCALER (2) @ 125,000.00 (250,000.00) SUNCTIONING MACHINE (2) @ 230,000.00 (460,000.00) 63012100 - KAJOLA -DENTAL CENTER OKEHO 63023000 - OYO EAST- DENTAL CENTER OYO 6303800 - GOVERNMENT DENTAL CENTER DUGBE 6302200 - AKINYELE - DENTAL MONIYA 6303900 IBADAN SOUTH WEST - MAXILLOFACIAL UNITY RING ROAD STATE",
+    "economicClassification": "PURCHASE OF HEALTH / MEDICAL EQUIPMENT",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [150000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 232.73,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_b3bf7e9190779856f5da115e",
+        "amountNgn": 150000000.0,
+        "bbox": [637.1109619140625, 227.45184326171875, 661.109375, 231.9988555908203],
+        "distanceFromDescriptionBaselinePt": 5.28,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 17
+      }
+    ]
+  },
+  {
+    "reviewId": "review_cf9f479417c21428255bfa00",
+    "pageNumber": 30,
+    "projectCode": "04010325003102",
+    "projectCodeY0Pt": 99.53,
+    "description": "DIGITAL HYDROMETER (5) @ 100,000.00 (500,000.00) MOTAL & PESTLE (4) @ 100,000.00 (400,000.00) RRSH COMPOUNDING UNITS @ (6,000,000.00) BRITISH NATIONAL FORMULARY 2024 EDITION @( 120,000.00) EMDEX VOL.1; DRUG INFORMATION FOR HEALTHCARE PROFESSIONAL 2024 EDITION @ (35,000.00) EMDEX VOL.2; (NURSES REFERENCE) 2024-2025 EDITION @ (25,000.00) BRITISH PHARMACOPOEIA(BP) 2024 EDITION US S1,299. 63031000 - IBADAN SOUTH WEST - RING RD STATE HOSPITAL",
+    "economicClassification": "PURCHASE OF HEALTH / MEDICAL EQUIPMENT",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [130000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 106.85,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_ee646e05f5ab0a637ce73b98",
+        "amountNgn": 130000000.0,
+        "bbox": [637.1109619140625, 101.69184875488281, 661.109375, 106.23885345458984],
+        "distanceFromDescriptionBaselinePt": 5.16,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 18
+      }
+    ]
+  },
+  {
+    "reviewId": "review_4121731b6d3e02d71f767739",
+    "pageNumber": 30,
+    "projectCode": "04010325003202",
+    "projectCodeY0Pt": 146.33,
+    "description": "63031200 - IBADAN NORTH - ADEOYO MAT. TEACHING HOSPITAL 63023000 - OYO EAST - STATE HOSPITAL OYO 63011400 - IFEDAPO/ SAKI WEST - STATE HOSPITAL SAKI PURCHASE OF OTHER EQUIPMENT ((12) SAMSUNG 660L GENTLE SILVER REFRIGERATOR AND STABILIZER FOR DIRECTOR OFFICE @ 600,000.00 AND",
+    "economicClassification": "PURCHASE OF OTHER EQUIPMENTS",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [9000000.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 136.37,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_0c11d1fff043f2381df01375",
+        "amountNgn": 9000000.0,
+        "bbox": [640.9498291015625, 148.49185180664062, 661.1102294921875, 153.0388641357422],
+        "distanceFromDescriptionBaselinePt": 12.12,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 19
+      }
+    ]
+  },
+  {
+    "reviewId": "review_ab921cc5a891dc62c0914bb1",
+    "pageNumber": 30,
+    "projectCode": "04010324002902",
+    "projectCodeY0Pt": 158.69,
+    "description": "150,000.00 RESPECTIVELY REHABILITATION / REPAIRS OF FIXED ASSETS - GENERAL",
+    "economicClassification": "REHABILITATION / REPAIRS OF OFFICE",
+    "functionClassification": "GENERAL HOSPITAL SERVICES",
+    "candidate2026AmountsNgn": [0.0],
+    "reason": "amount_not_aligned_to_description",
+    "descriptionBaselineY0Pt": 157.43,
+    "candidate2026AmountEvidence": [
+      {
+        "candidateId": "candidate_a905a352d6d4bf5737c697fb",
+        "amountNgn": 0.0,
+        "bbox": [654.404541015625, 160.85183715820312, 661.0865478515625, 165.3988494873047],
+        "distanceFromDescriptionBaselinePt": 3.42,
+        "evidencePdfPath": "oyo-2026/review/candidate-evidence.pdf",
+        "evidencePdfPageNumber": 20
+      }
+    ]
+  },
+  {
+    "reviewId": "review_d7aed6137afa2a8263b0943a",
+    "pageNumber": 208,
+    "reason": "unsupported_page_layout",
+    "detectedLayout": "health_sector_summary"
+  }
+]

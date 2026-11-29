@@ -1,0 +1,35 @@
+{
+  "name": "web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "tsc -b && vp build",
+    "lint": "vp lint",
+    "preview": "vp preview",
+    "supabase:dryrun": "pnpm supabase db push --dry-run --remote",
+    "supabase:push": "pnpm supabase db push --remote"
+  },
+  "dependencies": {
+    "@citrace/contracts": "catalog:",
+    "@citrace/datasets": "catalog:",
+    "@citrace/signals": "catalog:",
+    "@supabase/supabase-js": "catalog:",
+    "@tailwindcss/vite": "catalog:",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "supabase": "catalog:",
+    "typescript": "~7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

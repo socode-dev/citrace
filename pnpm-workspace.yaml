@@ -1,0 +1,22 @@
+packages:
+  - apps/*
+  - packages/*
+  - tools/*
+
+catalogMode: prefer
+
+catalog:
+  "@citrace/contracts": workspace:*
+  "@citrace/datasets": workspace:*
+  "@citrace/signals": workspace:*
+  "@supabase/supabase-js": ^2.119.2
+  "@tailwindcss/vite": ^4.3.5
+  "@types/node": ^26.6.5
+  supabase: ^3.4.0
+  tailwindcss: ^4.3.5
+  typescript: ^7.0.2
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vite-plus: 1.8.0
+  zod: ^4.6.7
+overrides:
+  vite@*: "catalog:"

@@ -1,0 +1,12 @@
+{
+  "name": "@citrace/datasets",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./oyo-2026/manifest.json": "./oyo-2026/manifest.json",
+    "./oyo-2026/lines.json": "./oyo-2026/lines.json",
+    "./oyo-2026/review.json": "./oyo-2026/review.json",
+    "./oyo-2026/review/candidate-evidence.pdf": "./oyo-2026/review/candidate-evidence.pdf"
+  }
+}

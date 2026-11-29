@@ -1,0 +1,30 @@
+{
+  "name": "citrace",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp run web#dev",
+    "build": "vp run -r build",
+    "check": "vp check",
+    "test": "vp run -r test",
+    "format": "vp check --fix",
+    "preview": "vp run web#preview",
+    "ready": "pnpm check && pnpm test && pnpm build",
+    "prepare": "vp config",
+    "index:oyo": "uv run --project apps/indexer python -m citrace_indexer.extract --input apps/indexer/raw/OYO-STATE-FY-2026-NCOA-APPROVED-BUDGET.pdf --output packages/datasets/oyo-2026/lines.json --review-output packages/datasets/oyo-2026/review.json && uv run --project apps/indexer python -m citrace_indexer.crop_evidence --input apps/indexer/raw/OYO-STATE-FY-2026-NCOA-APPROVED-BUDGET.pdf --lines packages/datasets/oyo-2026/lines.json --review packages/datasets/oyo-2026/review.json --dataset-root packages/datasets && uv run --project apps/indexer python -m citrace_indexer.manifest --input apps/indexer/raw/OYO-STATE-FY-2026-NCOA-APPROVED-BUDGET.pdf --dataset-root packages/datasets/oyo-2026 --source-url https://budget.oyostate.gov.ng/download/oyo-state-fy-2026-ncoa-approved-budget/ --source-published-at 2026-01-30"
+  },
+  "devDependencies": {
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
