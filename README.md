@@ -4,7 +4,7 @@
 
 Citrace turns dense, multi-hundred-page government budget PDFs into structured, searchable records—combining transparent deterministic checks, source-page citations, and low-bandwidth evidence views so journalists, civic groups, and residents can inspect public spending without downloading massive files over mobile data.
 
-> **Live Demo:** `https://vercel.app`  
+> **Live Demo:** `https://citrace.vercel.app`  
 > **Status:** Working Prototype (Oyo State FY 2026 NCOA Approved Budget)
 
 ---
