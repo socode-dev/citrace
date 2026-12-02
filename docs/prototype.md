@@ -1,61 +1,46 @@
-﻿# Citrace Prototype
+# Citrace Prototype
 
-## Purpose
+## Why I built it
 
-This prototype demonstrates how public budget records can be extracted, checked with transparent rules, and reviewed against source material. It focuses on the Oyo State FY 2026 NCOA Approved Budget.
+I built this prototype to show how people can inspect a real public budget with transparent checks and source citations. It uses the Oyo State FY 2026 NCOA Approved Budget. It is a working, deliberately limited demonstration of the larger Citrace application I plan to build.
 
-It is a narrow fellowship-application demonstration, not the full Citrace service.
+## What people can do today
 
-## Visitor journey
+1. Open the public budget catalog and select the indexed Oyo budget.
+2. Browse its 1,248 machine-extracted budget lines and the items selected by deterministic checks.
+3. Review 23 extraction-review entries, including 20 possible amount candidates.
+4. Open the zoomable candidate evidence PDF for those extraction-review candidates.
+5. Submit anonymous community feedback on a possible amount and read the responses.
 
-1. A visitor opens the budget catalog.
-2. The visitor selects an indexed budget. Queued entries are visibly unavailable.
-3. Citrace loads that dataset and runs its deterministic checks.
-4. The visitor browses items selected for review and pages where extraction was uncertain.
-5. The visitor opens available source evidence.
-6. The visitor may submit anonymous community feedback on a possible amount.
+The catalog and dataset do not require an account. The feedback form uses Supabase and does not request a name or account.
 
-The catalog and budget data remain available without an account.
+## What I implemented
 
-## Included
+- A local Python indexer that creates versioned JSON data and evidence artifacts.
+- A public React application that loads the generated Oyo dataset.
+- Deterministic TypeScript checks with visible rule descriptions and measurements.
+- A zoomable PDF containing source-page context for extraction-review amount candidates.
+- Anonymous, append-only Supabase community feedback with the choices `confirmed`, `incorrect`, and `uncertain`.
 
-- One real indexed source: Oyo State FY 2026 NCOA Approved Budget.
-- Local Python extraction and evidence generation.
-- Versioned JSON artifacts and candidate evidence PDF.
-- Deterministic TypeScript checks with visible explanations and figures.
-- Public catalog, budget review screens, and responsive layout.
-- Supabase Postgres for append-only community feedback events.
-- Anonymous feedback choices: `confirmed`, `incorrect`, and `uncertain`.
-- Optional, length-limited note. The interface advises contributors not to include personal information.
+## What this prototype does not do
 
-## Not included
-
-- Automatic fetching or indexing of other governments' PDFs.
-- A general-purpose ingestion API or job queue.
-- AI-generated explanations.
-- User accounts, reviewer invitations, or identity-based reputation.
-- Claims that automated checks or community feedback establish wrongdoing.
-- A production abuse-prevention or moderation system.
+The live prototype does not fetch or index other governments' documents in the background. It has no hosted ingestion API, job queue, user accounts, authenticated review workflow, AI-generated explanations, or production moderation and abuse controls. Its queued catalog entries are illustrative and are not indexed budgets.
 
 ## Data and evidence limits
 
-The source PDF is processed locally. The web app consumes generated public artifacts; it does not upload a visitor's PDF.
+I processed the Oyo source PDF locally. The web app serves the generated dataset; visitors do not upload a PDF. The manifest records the source checksum, generator version, artifact counts, and known limitations. The original PDF download date was not recorded and remains unknown.
 
-The Oyo dataset manifest records the source checksum, generator version, artifact counts, and known limitations. The original download date was not recorded, so it remains unknown.
+The 1,248 extracted lines are machine-generated and have not all been human-verified. The indexer withheld 20 possible amounts because their alignment with descriptions was uncertain. It also recorded two repeated project-code rows and one unsupported page layout for review.
 
-The dataset contains machine-extracted records that have not all been human-verified. The indexer withheld amount candidates when their alignment with descriptions was uncertain. It also recorded duplicate project-code rows and an unsupported page layout for review.
-
-The zoomable candidate evidence PDF supports extraction-review candidates. It must not be presented as evidence for an automated signal unless it contains that signal's actual source page and relevant line. Automated signals without matching highlighted evidence should show the source citation and clearly state that a signal-specific evidence view is unavailable.
+Automated signals show a source page number and link to the Oyo State budget page, where visitors can open the original budget documents. The link does not jump directly to the cited PDF page, and automated signals do not currently have a signal-specific zoomable PDF view. The candidate evidence PDF is for extraction-review candidates only; it is not evidence for an automated signal unless it contains that signal's source page and relevant line. The app says when a signal-specific view is unavailable.
 
 ## Community feedback
 
-A feedback event is tied to the dataset ID, dataset version, and stable candidate ID. It stores a decision, optional note, and timestamp. The form does not request a name or account.
+Each feedback event records the dataset ID, dataset version, stable candidate ID, response, optional note, and timestamp. Visitors may read and submit events; they cannot update or delete them. The app reports a response as saved only after Supabase confirms the insert.
 
-Events are append-only. Visitors may read and insert feedback but must not update or delete stored events. The UI reports feedback as saved only after Supabase confirms the insert.
+Feedback is anonymous and unverified. It records a visitor's view; it does not verify a budget line or establish who submitted the response. The form advises visitors not to include personal information.
 
-Community feedback is unverified and does not identify who submitted it. It is not a human-verified audit finding.
-
-## Architecture
+## How the prototype works
 
 ```mermaid
 flowchart LR
@@ -66,4 +51,4 @@ flowchart LR
   WEB --> DB[(Supabase community review events)]
 ```
 
-By processing the budget locally and serving compact JSON with evidence pages only when requested, Citrace lets people inspect public spending without first downloading the entire multi-megabyte government PDF over mobile data.
+I process the large source PDF locally and publish compact JSON with the evidence PDF available when requested. This lets people inspect the indexed budget without first downloading the entire multi-megabyte source PDF over mobile data.

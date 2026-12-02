@@ -1,10 +1,10 @@
-﻿# Citrace
+# Citrace
 
 **Evidence-linked civic audit infrastructure for public budgets and procurement records.**
 
 Citrace turns dense, multi-hundred-page government budget PDFs into structured, searchable records—combining transparent deterministic checks, source-page citations, and low-bandwidth evidence views so journalists, civic groups, and residents can inspect public spending without downloading massive files over mobile data.
 
-> **Live Demo:** `https://citrace.vercel.app`  
+> **Live Demo:** [Open Citrace](https://citrace.vercel.app)
 > **Status:** Working Prototype (Oyo State FY 2026 NCOA Approved Budget)
 
 ---
@@ -15,7 +15,7 @@ Public budgets in Nigeria and across the Global South are often published as 500
 
 Citrace is built around three core engineering principles:
 
-- **Evidence Before Interpretation:** Every record and review flag links directly back to its dataset version, source page, and line context.
+- **Evidence Before Interpretation:** Records and flags carry dataset-version and source-page citations. The current prototype has a zoomable evidence PDF for extraction-review candidates; the planned full application will provide a signal-specific view for every flag.
 - **Deterministic Checks Over Black-Box AI:** Transparent, auditable TypeScript rules identify review candidates first—never implying misconduct from a statistical anomaly alone.
 - **Bandwidth-Conscious Design:** Heavy PDF extraction runs offline into compact JSON artifacts, loading targeted evidence pages only when requested.
 
@@ -38,13 +38,13 @@ flowchart LR
 
 This repository contains a focused, working demonstration built around the **Oyo State FY 2026 NCOA Approved Budget**, alongside the architecture for the full 12-month open-source platform.
 
-| Capability                | Current Prototype                                                     | Planned Full Platform                                                                     |
-| :------------------------ | :-------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- |
-| **Budget Coverage**       | Oyo State FY 2026 Approved Budget (pre-indexed)                       | Automated background ingestion across federal, state, and procurement portals             |
-| **Extraction & Evidence** | Local Python extraction + zoomable candidate evidence PDF             | Multi-layout parser with OCR fallback and automated line-level coordinate highlighting    |
-| **Audit Rules**           | Deterministic TypeScript checks (duplicates, extraction review flags) | Expanded open rule library (cross-agency unit-cost outliers, split contracts, YoY shifts) |
-| **Explanations**          | Transparent rule metrics & plain rule descriptions                    | Optional, citation-grounded AI summaries with deterministic fallbacks                     |
-| **Human Review**          | Anonymous, append-only community feedback via Supabase                | Authenticated reviewer workflows, disagreement tracking, and cited dossier exports        |
+| Capability                | Current Prototype                                                     | Planned Full Platform                                                                      |
+| :------------------------ | :-------------------------------------------------------------------- | :----------------------------------------------------------------------------------------- |
+| **Budget Coverage**       | Oyo State FY 2026 Approved Budget (pre-indexed)                       | Automated background ingestion across federal, state, and procurement portals              |
+| **Extraction & Evidence** | Local Python extraction + zoomable candidate evidence PDF             | Multi-layout parser with OCR fallback and automated line-level coordinate highlighting     |
+| **Audit Rules**           | Deterministic TypeScript checks (duplicates, extraction review flags) | Expanded open rule library (cross-agency unit-cost outliers, split contracts, YoY shifts)  |
+| **Explanations**          | Transparent rule metrics & plain rule descriptions                    | Controlled, citation-grounded AI explanations for every flag, with deterministic fallbacks |
+| **Human Review**          | Anonymous, append-only community feedback via Supabase                | Authenticated reviewer workflows, disagreement tracking, and cited dossier exports         |
 
 ---
 
@@ -101,4 +101,4 @@ Automated checks and anonymous community submissions identify records worth huma
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](LICENSE) for details.
